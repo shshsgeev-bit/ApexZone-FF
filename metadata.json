@@ -1,0 +1,6 @@
+{
+  "name": "ApexZone SMS",
+  "description": "Bilingual mobile payment SMS reader and Firebase transaction monitor for bKash, Nagad, Rocket, and Upay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
